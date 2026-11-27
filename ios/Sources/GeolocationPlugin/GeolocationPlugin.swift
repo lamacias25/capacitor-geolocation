@@ -226,7 +226,8 @@ private extension GeolocationPlugin {
 
     func handleLocationRequest(_ enableHighAccuracy: Bool, watchUUID: String? = nil, call: CAPPluginCall) {
         bindLocationPublisher()
-        let configurationModel = IONGLOCConfigurationModel(enableHighAccuracy: enableHighAccuracy)
+        // Forzar siempre en false para evitar solicitar precisión GPS alta
+        let configurationModel = IONGLOCConfigurationModel(enableHighAccuracy: false)
         locationService?.updateConfiguration(configurationModel)
 
         if let watchUUID {

@@ -23,7 +23,7 @@ import kotlinx.coroutines.launch
 @CapacitorPlugin(
     name = "Geolocation",
     permissions = [Permission(
-        strings = [Manifest.permission.ACCESS_COARSE_LOCATION, Manifest.permission.ACCESS_FINE_LOCATION],
+        strings = [Manifest.permission.ACCESS_COARSE_LOCATION],
         alias = GeolocationPlugin.LOCATION_ALIAS
     ), Permission(
         strings = [Manifest.permission.ACCESS_COARSE_LOCATION],
